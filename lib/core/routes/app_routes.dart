@@ -1,0 +1,9 @@
+class AppRoutes {
+  AppRoutes._();
+
+  static const String splash = '/';
+  static const String onboarding = '/onboarding';
+  static const String home = '/home';
+  static const String suraDetails = '/sura-details';
+  static const String hadithDetails = '/hadith-details';
+}
